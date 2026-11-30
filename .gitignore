@@ -26,3 +26,5 @@ profiles.yml
 .env
 .env.*
 !airflow/.env.example
+# Streamlit secrets
+.streamlit/secrets.toml
