@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: fact_order_items
+    description: "Fact table containing unique order items"
+    columns:
+      - name: ORDER_ID
+        data_tests:
+          - not_null
+
+      - name: ORDER_ITEM_ID
+        data_tests:
+          - not_null
+
+  - name: fact_payments
+    description: "Fact table containing payment records"
+    columns:
+      - name: ORDER_ID
+        data_tests:
+          - not_null
+
+      - name: PAYMENT_SEQUENTIAL
+        data_tests:
+          - not_null

@@ -1,0 +1,28 @@
+
+target/
+dbt_packages/
+logs/
+.env
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Airflow
+airflow/logs/
+airflow/config/
+airflow/secrets/
+airflow/.env
+airflow/build-log.txt
+
+# Credentials and private keys
+profiles.yml
+*.p8
+*.pem
+*.key
+
+# Environment variables
+.env
+.env.*
+!airflow/.env.example

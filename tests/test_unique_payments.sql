@@ -1,0 +1,12 @@
+SELECT
+    ORDER_ID,
+    PAYMENT_SEQUENTIAL,
+    COUNT(*) AS DUPLICATE_COUNT
+
+FROM {{ ref('fact_payments') }}
+
+GROUP BY
+    ORDER_ID,
+    PAYMENT_SEQUENTIAL
+
+HAVING COUNT(*) > 1

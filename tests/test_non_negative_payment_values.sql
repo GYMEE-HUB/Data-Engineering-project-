@@ -1,0 +1,4 @@
+SELECT *
+FROM {{ ref('fact_payments') }}
+WHERE PAYMENT_VALUE < 0
+   OR PAYMENT_INSTALLMENTS < 0
